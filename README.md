@@ -1,6 +1,11 @@
+[![CI](https://github.com/egrosdou01/personal-blog/actions/workflows/deploy.yml/badge.svg)](https://github.com/egrosdou01/personal-blog/actions)
+[![License](https://img.shields.io/badge/license-Apache-blue.svg)](LICENSE)
+
 # grosdouli.dev
 
 Personal portfolio for [Eleni Grosdouli](https://grosdouli.dev). The bi-weekly blog post is available [here](https://blog.grosdouli.dev).
+
+NOTE: I am not a fullstack engineer. Most of the work was done by an Agent. Corrections applied by myself on the way.
 
 ## Stack
 
