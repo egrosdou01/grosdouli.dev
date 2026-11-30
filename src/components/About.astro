@@ -1,0 +1,92 @@
+---
+---
+
+<section id="about" class="py-24 max-w-4xl mx-auto px-4 sm:px-6">
+  <p class="section-label">About</p>
+  <h2 class="section-heading">Hi, I'm Eleni</h2>
+  <p class="text-base mb-10" style="color: #c8a3e1;">
+    Engineer. Builder. Homelabber. Sports Enthusiast.
+  </p>
+
+  <div class="flex flex-col sm:flex-row gap-8 mb-12 items-start">
+    <img
+      src="/eleni_blog_logo.jpg"
+      alt=" Eleni Grosdouli"
+      class="w-36 h-36 rounded-2xl object-cover shrink-0"
+      style="border: 2px solid #662e85;"
+    />
+    <div class="text-sm leading-relaxed space-y-3" style="color: #888;">
+      <p>
+        I'm a <span class="text-white font-medium">Technical Marketing Engineer at Isovalent, Cisco</span> based in Germany,
+        working at the intersection of Cloud Native, infrastructure, networking, and security.
+        I build trust with people I work with by solving complex problems with inventive solutions, and I genuinely enjoy every conversation along the way.
+        My approach is to spin up a lab, break things, fix things, then write it all down so others don't have to start from scratch.
+      </p>
+      <div class="flex flex-wrap gap-3 pt-1">
+        <a href="https://github.com/egrosdou01" target="_blank" rel="noopener" class="btn-ghost text-xs px-3 py-1.5">GitHub</a>
+        <a href="https://www.linkedin.com/in/eleni-grosdouli-85a1a5116" target="_blank" rel="noopener" class="btn-ghost text-xs px-3 py-1.5">LinkedIn</a>
+        <a href="https://blog.grosdouli.dev" target="_blank" rel="noopener" class="btn-ghost text-xs px-3 py-1.5">Blog ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- My Story -->
+  <div class="mb-12">
+    <h3 class="text-lg font-semibold text-white mb-4">My Story</h3>
+    <div class="text-sm leading-relaxed space-y-3" style="color: #888;">
+      <p>
+        I started my career in networking and security, writing ACLs, pushing configuration to network devices, capturing packets, and learning that Production issues never announce themselves. Taking a step back and reviewing the basics is the way to track the root cause and apply the right fix.      </p>
+      <p>
+        Over the years, I moved through enterprise support, Cisco's Customer Experience consulting organisation, and Tanium, where I helped customers respond to critical incidents like Log4j, Confluence CVEs, and many others. What I cherish from every role? Communicate clearly under pressure and build lasting trust with customers and partners.
+      </p>
+      <p>
+        In 2023, I returned to Cisco to go deep on Cloud Native, GitOps, Internal Development Platforms (IDPs), Cilium, and eBPF. I lead workshops, support pre-sales, and help customers navigate the shift to Cloud Native infrastructure. Now at Isovalent, I bring that same energy to technical marketing, turning real hands-on experience into content that actually helps the community.
+      </p>
+      <p>
+        Outside of work, I write a bi-weekly technical blog, contribute to open-source projects like ProjectSveltos and Cilium, and speak at conferences like OSSummit and Kubernetes Community Days. If I spend time learning something, I write it down. Someone else out there is probably stuck on the same thing.
+      </p>
+    </div>
+  </div>
+
+  <!-- Current Focus -->
+  <div class="mb-12">
+    <h3 class="text-lg font-semibold text-white mb-4">What I'm Focused On</h3>
+    <div class="grid sm:grid-cols-2 gap-3">
+      {[
+        { icon: '☸️', label: 'Kubernetes', desc: 'Projects involved in crafting IDPs' },
+        { icon: '🔀', label: 'Multi-Cluster Deployments', desc: 'ArgoCD, Flux, Sveltos' },
+        { icon: '🚢', label: 'Fleet Management', desc: 'Sveltos as the tool for Kubernetes fleet management' },
+        { icon: '🌐', label: 'Cloud Native Networking', desc: 'Cilium for networking and security' },
+        { icon: '✍️', label: 'Technical Writing & Speaking', desc: 'Blog posts, conference talks, workshops' },
+      ].map(f => (
+        <div class="flex items-start gap-3 p-4 rounded-xl" style="background: #1e1e1e; border: 1px solid #2a2a2a;">
+          <span class="text-xl shrink-0">{f.icon}</span>
+          <div>
+            <p class="font-medium text-white text-sm">{f.label}</p>
+            <p class="text-xs mt-0.5" style="color: #888;">{f.desc}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+
+  <!-- Outside tech -->
+  <div class="mb-12">
+    <h3 class="text-lg font-semibold text-white mb-4">Outside of Tech</h3>
+    <p class="text-sm leading-relaxed" style="color: #888;">
+      You will find me practicing <span class="text-white font-medium">boxing and kickboxing</span> in a local gym. In winter, I am exploring ski slopes
+      while summer is all about hiking and catching the waves whenever I’m near the ocean. 🥊 🏔️ 🥾 🌊 🏄‍♂️
+    </p>
+  </div>
+
+  <!-- CTA -->
+  <div class="p-6 rounded-2xl" style="background: rgba(102,46,133,0.1); border: 1px solid rgba(102,46,133,0.3);">
+    <p class="font-semibold text-white mb-1">Let's Connect</p>
+    <p class="text-sm mb-4" style="color: #888;">
+      Whether it's a collaboration, a talk, or just a conversation about topics I care about, I'm always happy to connect.
+    </p>
+    <a href="https://www.linkedin.com/in/eleni-grosdouli-85a1a5116" target="_blank" rel="noopener" class="btn-primary text-sm">
+      Connect on LinkedIn ↗
+    </a>
+  </div>
+</section>

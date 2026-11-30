@@ -1,0 +1,57 @@
+---
+const links = [
+  { href: '/#about',          label: 'About'       },
+  { href: '/#experience',     label: 'Experience'  },
+  { href: '/#skills',         label: 'Skills'      },
+  { href: '/#certifications', label: 'Certs'       },
+  { href: '/#oss',            label: 'Open Source' },
+  { href: '/talks',           label: 'Talks'       },
+  { href: 'https://blog.grosdouli.dev', label: 'Blog', external: true },
+];
+---
+
+<header class="fixed top-0 inset-x-0 z-50 border-b" style="background: rgba(18,18,18,0.85); backdrop-filter: blur(12px); border-color: #2a2a2a;">
+  <nav class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+    <a href="/" class="font-mono text-sm font-semibold tracking-tight" style="color: #c8a3e1;">
+      eleni@grosdouli.dev<span class="animate-pulse">_</span>
+    </a>
+
+    <ul class="hidden md:flex items-center gap-1">
+      {links.map(link => (
+        <li>
+          <a
+            href={link.href}
+            target={link.external ? '_blank' : undefined}
+            rel={link.external ? 'noopener noreferrer' : undefined}
+            class="nav-link px-3 py-1.5 text-sm rounded-lg transition-all duration-200"
+          >
+            {link.label}{link.external && <span class="ml-1 opacity-50 text-xs">↗</span>}
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <details class="md:hidden group">
+      <summary class="list-none cursor-pointer p-2" style="color: #888;">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 group-open:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 hidden group-open:block" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </summary>
+      <div class="absolute top-16 inset-x-0 border-b p-4 flex flex-col gap-1" style="background: #1e1e1e; border-color: #2a2a2a;">
+        {links.map(link => (
+          <a
+            href={link.href}
+            target={link.external ? '_blank' : undefined}
+            rel={link.external ? 'noopener noreferrer' : undefined}
+            class="nav-link px-4 py-2.5 text-sm rounded-lg transition-colors"
+          >
+            {link.label}
+          </a>
+        ))}
+      </div>
+    </details>
+  </nav>
+</header>

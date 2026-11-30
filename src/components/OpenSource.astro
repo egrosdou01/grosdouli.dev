@@ -1,0 +1,47 @@
+---
+const contributions = [
+  { type: 'Core Maintainer', project: 'ProjectSveltos', desc: 'Documentation for Sveltos, the Kubernetes add-on controller for fleet management.', url: 'https://github.com/projectsveltos' },
+  { type: 'Core Maintainer', project: 'k8s-cleaner', desc: 'Documentation for k8s-cleaner. A Kubernetes controller Cleaner.', url: 'https://github.com/gianlucam76/k8s-cleaner' },
+  { type: 'Author',          project: 'Cilium Blog',    desc: 'Featured articles on Cilium, Tetragon, and Platform Engineering.',        url: 'https://cilium.io/blog/' },
+  { type: 'Author',          project: 'Sveltos Blog',   desc: 'GitOps and DevOps, Fleet Management, and Platform Engineering',         url: 'https://website.projectsveltos.io/blog/' },
+];
+---
+
+<section id="oss" class="py-24 max-w-4xl mx-auto px-4 sm:px-6">
+  <p class="section-label">Open Source</p>
+  <h2 class="section-heading">Open Source & Community</h2>
+
+  <!-- Contributions table -->
+  <div class="mt-8 space-y-0">
+    {contributions.map(c => (
+      <a href={c.url} target="_blank" rel="noopener noreferrer"
+        class="grid sm:grid-cols-[140px_160px_1fr] gap-2 sm:gap-6 py-5 border-t items-center hover:bg-[#1e1e1e] rounded-lg px-2 -mx-2 transition-colors"
+        style="border-color: #2a2a2a;">
+        <span class="text-xs uppercase tracking-wider font-medium" style="color: #555;">{c.type}</span>
+        <span class="font-semibold text-white text-sm">{c.project}</span>
+        <span class="text-sm" style="color: #888;">{c.desc}</span>
+      </a>
+    ))}
+    <div class="border-t" style="border-color: #2a2a2a;"></div>
+  </div>
+
+  <!-- Speaking -->
+  <div class="mt-14">
+    <h3 class="text-lg font-semibold text-white mb-5">Public Speaking</h3>
+    <div class="flex flex-wrap gap-3">
+      <a href="https://blog.grosdouli.dev/talks" target="_blank" rel="noopener" class="btn-ghost text-sm">Talks archive ↗</a>
+      <a href="https://sessionize.com/eleni-grosdouli/" target="_blank" rel="noopener" class="btn-ghost text-sm">Sessionize profile ↗</a>
+    </div>
+  </div>
+
+  <!-- Personal Blog -->
+  <div class="mt-14 p-6 rounded-2xl" style="background: rgba(102,46,133,0.1); border: 1px solid rgba(102,46,133,0.3);">
+    <p class="font-semibold text-white mb-1">Technical Blog</p>
+    <p class="text-sm mb-4" style="color: #888;">
+      Bi-weekly posts on Cloud Native infrastructure and platform engineering, with a focus on projects like Cilium, ProjectSveltos, Gateway API, etc.
+    </p>
+    <a href="https://blog.grosdouli.dev" target="_blank" rel="noopener" class="btn-primary text-sm">
+      blog.grosdouli.dev ↗
+    </a>
+  </div>
+</section>

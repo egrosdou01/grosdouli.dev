@@ -1,0 +1,68 @@
+---
+const groups = [
+  {
+    name: 'Cloud Native & Kubernetes',
+    items: ['Kubernetes: RKE2, Talos, OpenShift', 'GitOps: ArgoCD, Flux', 'Fleet Management: Sveltos', 'Cilium', 'eBPF', 'Tetragon'],
+  },
+  {
+    name: 'Cloud & Infrastructure',
+    items: ['Hyperscalers: AWS, Azure, GCP', 'Hybrid & Multi-Cloud', 'Bare Metal', 'Virtualisation', 'Terraform / OpenTofu','Ansible'],
+  },
+  {
+    name: 'Programming & Tooling',
+    items: ['Python', 'Bash', 'Go (Work in Progress)', 'Technical Writing & Documentation', 'Customer Workshops & Webinars', 'Presales'],
+  },
+];
+
+const languages = [
+  { lang: 'Greek',   level: 'Native',               flag: '🇬🇷' },
+  { lang: 'English', level: 'Full professional',    flag: '🇬🇧' },
+  { lang: 'German',  level: 'Full professional', flag: '🇩🇪' },
+  { lang: 'French',  level: 'Beginner', flag: '🇫🇷' },
+];
+---
+
+<section id="skills" class="py-24 max-w-4xl mx-auto px-4 sm:px-6">
+
+  <!-- Technical Skills -->
+  <p class="section-label">Skills</p>
+  <h2 class="section-heading">Technical Skills</h2>
+
+  <div class="mt-8 space-y-8">
+    {groups.map(g => (
+      <div class="grid sm:grid-cols-[200px_1fr] gap-4 sm:gap-8 py-6 border-t" style="border-color: #2a2a2a;">
+        <h3 class="text-sm font-semibold" style="color: #c8a3e1;">{g.name}</h3>
+        <ul class="flex flex-wrap gap-x-6 gap-y-2">
+          {g.items.map(item => (
+            <li class="text-sm flex items-center gap-2" style="color: #888;">
+              <span class="w-1 h-1 rounded-full shrink-0" style="background: #662e85;"></span>
+              {item}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+    <!-- closing bottom border -->
+    <div class="border-t" style="border-color: #2a2a2a;"></div>
+  </div>
+
+  <!-- Languages — separate section -->
+  <div class="mt-20">
+    <p class="section-label">Languages</p>
+    <h2 class="section-heading">Languages</h2>
+
+    <div class="mt-8 space-y-0">
+      {languages.map(l => (
+        <div class="grid sm:grid-cols-[200px_1fr] gap-4 sm:gap-8 py-5 border-t items-center" style="border-color: #2a2a2a;">
+          <div class="flex items-center gap-3">
+            <span class="text-xl">{l.flag}</span>
+            <span class="text-sm font-semibold text-white">{l.lang}</span>
+          </div>
+          <span class="text-sm" style="color: #888;">{l.level}</span>
+        </div>
+      ))}
+      <div class="border-t" style="border-color: #2a2a2a;"></div>
+    </div>
+  </div>
+
+</section>

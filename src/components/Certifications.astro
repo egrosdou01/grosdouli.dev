@@ -1,0 +1,56 @@
+---
+const groups = [
+  {
+    label: 'Kubernetes & Cloud Native',
+    items: [
+      { name: 'Kubestronaut',  sub: 'CKA · CKAD · CKS · KCNA · KCSA', highlight: true },
+      { name: 'CCA',           sub: 'Cilium Certified Associate' },
+    ],
+  },
+  {
+    label: 'Cisco',
+    items: [
+      { name: 'Cisco DevNet Professional', sub: 'Network Automation & Programmability' },
+      { name: 'CCNP R&S',                  sub: 'Routing & Switching' },
+      { name: 'CCNP Service Provider',     sub: 'Service Provider Networking' },
+    ],
+  },
+  {
+    label: 'Other',
+    items: [
+      { name: 'ITIL Foundation', sub: 'IT Service Management' },
+      { name: 'ITIL-CSI',       sub: 'Continual Service Improvement' },
+      { name: 'HashiCorp Terraform Associate', sub: 'Infrastructure as Code (003)' },
+      { name: 'CompTIA Cloud+', sub: 'Cloud Infrastructure & Services' },
+    ],
+  },
+];
+---
+
+<section id="certifications" class="py-24" style="background: #1a1a1a;">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6">
+    <p class="section-label">Certifications</p>
+    <h2 class="section-heading">Certifications</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      {groups.map(group => (
+        <div>
+          <h3 class="text-xs font-semibold uppercase tracking-widest mb-4" style="color: #662e85;">{group.label}</h3>
+          <div class="space-y-3">
+            {group.items.map(cert => (
+              <div class={`card py-4 flex items-center gap-3 ${cert.highlight ? 'border-[#662e85]' : ''}`} style={cert.highlight ? 'border-color: #662e85;' : ''}>
+                {cert.highlight && (
+                  <span class="text-xl shrink-0">☸️</span>
+                )}
+                <div>
+                  <p class="font-semibold text-white text-sm">{cert.name}</p>
+                  <p class="text-xs mt-0.5" style="color: #888;">{cert.sub}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
