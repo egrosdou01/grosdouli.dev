@@ -1,11 +1,14 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
+import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://grosdouli.dev',
-  integrations: [tailwind(), sitemap()],
+  integrations: [sitemap()],
   output: 'static',
   trailingSlash: 'ignore',
   compressHTML: true,
+  vite: {
+    plugins: [tailwindcss()],
+  },
 });

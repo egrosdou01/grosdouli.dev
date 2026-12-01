@@ -1,3 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-purple-primary: #662e85;
+  --color-purple-dark: #5c2978;
+  --color-purple-darker: #47205d;
+  --color-purple-light: #853cad;
+  --color-purple-lightest: #c8a3e1;
+
+  --color-bg-base: #121212;
+  --color-bg-card: #1e1e1e;
+  --color-bg-line: #2a2a2a;
+
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+}
+
 @font-face {
   font-family: 'Outfit';
   src: url('/fonts/Outfit-VariableFont_wght.ttf') format('truetype');
@@ -22,10 +40,6 @@
   font-display: swap;
 }
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 @layer base {
   html {
     scroll-behavior: smooth;
@@ -33,7 +47,7 @@
   }
 
   body {
-    @apply bg-[#121212] text-white font-sans antialiased;
+    @apply bg-bg-base text-white font-sans antialiased;
   }
 
   ::selection {
@@ -61,7 +75,7 @@
   }
 
   .card {
-    @apply bg-[#1e1e1e] border border-[#2a2a2a] rounded-2xl p-6;
+    @apply bg-bg-card border border-bg-line rounded-2xl p-6;
     transition: border-color 0.25s, transform 0.25s;
   }
 
@@ -106,7 +120,7 @@
   }
 
   .btn-ghost {
-    @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-medium text-[#c8a3e1];
+    @apply inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-medium text-purple-lightest;
     border: 1px solid #662e85;
     transition: background 0.2s, color 0.2s;
   }
@@ -125,7 +139,7 @@
   }
   .timeline-item::after {
     content: '';
-    @apply absolute left-[5px] top-5 bottom-0 w-px bg-[#2a2a2a];
+    @apply absolute left-[5px] top-5 bottom-0 w-px bg-bg-line;
   }
   .timeline-item:last-child::after { display: none; }
 
